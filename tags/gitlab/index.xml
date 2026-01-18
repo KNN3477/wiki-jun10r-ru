@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gitlab on Jun10r.ru</title>
+    <link>https://Jun10r.ru/tags/gitlab/</link>
+    <description>Recent content in Gitlab on Jun10r.ru</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Sun, 18 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://Jun10r.ru/tags/gitlab/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Обзор GitLab</title>
+      <link>https://Jun10r.ru/posts/gitlab/gitlab-info/</link>
+      <pubDate>Sun, 18 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://Jun10r.ru/posts/gitlab/gitlab-info/</guid>
+      <description>&lt;h2 id=&#34;что-такое-gitlab&#34;&gt;Что такое GitLab?&lt;/h2&gt;&#xA;&lt;p&gt;GitLab - это полноценная DevOps-платформа, представленная в виде единого приложения. Она предоставляет всё необходимое для полного жизненного цикла разработки программного обеспечения: от управления исходным кодом и CI/CD до мониторинга и безопасности.&lt;/p&gt;&#xA;&lt;h3 id=&#34;ключевые-возможности&#34;&gt;Ключевые возможности&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Система контроля версий:&lt;/strong&gt; Основана на Git, предоставляет мощные инструменты для ветвления, слияния и ревью кода.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;CI/CD (непрерывная интеграция и доставка):&lt;/strong&gt; Встроенные инструменты для автоматической сборки, тестирования и развертывания приложений.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Реестр пакетов:&lt;/strong&gt; Встроенный реестр для хранения Docker-образов, npm-пакетов и многого другого.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Планирование и отслеживание:&lt;/strong&gt; Инструменты для управления проектами, отслеживания задач (issues) и планирования эпиков.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;преимущества-gitlab&#34;&gt;Преимущества GitLab&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Единая платформа:&lt;/strong&gt; Все инструменты DevOps в одном месте, что упрощает взаимодействие и ускоряет разработку.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Открытый исходный код:&lt;/strong&gt; GitLab Community Edition является бесплатным и имеет открытый исходный код.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Гибкость:&lt;/strong&gt; GitLab можно использовать как в облаке (SaaS), так и на собственных серверах (Self-managed).&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>

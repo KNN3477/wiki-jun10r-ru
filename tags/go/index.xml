@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Go on Jun10r.ru</title>
+    <link>https://Jun10r.ru/tags/go/</link>
+    <description>Recent content in Go on Jun10r.ru</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Sun, 18 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://Jun10r.ru/tags/go/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Создание сайтов с HUGO</title>
+      <link>https://Jun10r.ru/posts/hugo/hugo-info/</link>
+      <pubDate>Sun, 18 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://Jun10r.ru/posts/hugo/hugo-info/</guid>
+      <description>&lt;h2 id=&#34;что-такое-hugo&#34;&gt;Что такое HUGO?&lt;/h2&gt;&#xA;&lt;p&gt;HUGO - это один из самых популярных генераторов статических сайтов с открытым исходным кодом. Он написан на языке Go и известен своей невероятной скоростью сборки сайтов. HUGO берет ваши шаблоны и контент в формате Markdown и генерирует на их основе готовый HTML-сайт.&lt;/p&gt;&#xA;&lt;h3 id=&#34;основные-черты&#34;&gt;Основные черты&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Скорость:&lt;/strong&gt; HUGO способен обрабатывать тысячи страниц за миллисекунды.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Гибкость:&lt;/strong&gt; Поддерживает кастомные типы контента, таксономии и мощную систему шаблонов.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Простота:&lt;/strong&gt; Для начала работы достаточно одного бинарного файла, без сложных зависимостей.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Markdown:&lt;/strong&gt; Контент пишется в удобном формате Markdown с поддержкой &amp;ldquo;Front Matter&amp;rdquo; для метаданных.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;зачем-использовать-hugo&#34;&gt;Зачем использовать HUGO?&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Производительность:&lt;/strong&gt; Статические сайты очень быстрые и безопасные, так как не требуют серверной логики и баз данных.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Низкие затраты на хостинг:&lt;/strong&gt; Готовый сайт можно разместить на любом простом веб-сервере или CDN.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Контроль версий:&lt;/strong&gt; Весь сайт (контент, шаблоны, код) можно хранить в системе контроля версий, например, в Git.&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>

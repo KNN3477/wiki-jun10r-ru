@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sql on Jun10r.ru</title>
+    <link>https://Jun10r.ru/tags/sql/</link>
+    <description>Recent content in Sql on Jun10r.ru</description>
+    <generator>Hugo</generator>
+    <language>ru-ru</language>
+    <lastBuildDate>Sun, 18 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://Jun10r.ru/tags/sql/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Основы MySQL</title>
+      <link>https://Jun10r.ru/posts/mysql/mysql-info/</link>
+      <pubDate>Sun, 18 Jan 2026 00:00:00 +0000</pubDate>
+      <guid>https://Jun10r.ru/posts/mysql/mysql-info/</guid>
+      <description>&lt;h2 id=&#34;что-такое-mysql&#34;&gt;Что такое MySQL?&lt;/h2&gt;&#xA;&lt;p&gt;MySQL - это одна из самых популярных реляционных систем управления базами данных (СУБД) с открытым исходным кодом. Она используется для хранения, управления и извлечения структурированных данных с помощью языка SQL (Structured Query Language).&lt;/p&gt;&#xA;&lt;h3 id=&#34;ключевые-особенности&#34;&gt;Ключевые особенности&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Надежность и стабильность:&lt;/strong&gt; MySQL известна своей надежностью и используется во многих высоконагруженных проектах.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Кроссплатформенность:&lt;/strong&gt; Работает на большинстве операционных систем, включая Linux, Windows и macOS.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Масштабируемость:&lt;/strong&gt; Поддерживает репликацию и кластеризацию для горизонтального масштабирования.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Безопасность:&lt;/strong&gt; Предоставляет гибкую систему управления правами доступа.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;где-используется-mysql&#34;&gt;Где используется MySQL?&lt;/h3&gt;&#xA;&lt;p&gt;MySQL является основой для многих веб-приложений и платформ, включая:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
